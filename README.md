@@ -47,6 +47,6 @@ The project uses two datasets:
 Through this project, I gained hands-on experience in Power BI by importing and cleaning data, creating relationships between tables, writing DAX measures, designing interactive dashboards, and transforming raw data into meaningful business insights.
 
 
-## ✅ Conclusion
+##  Conclusion
 
 This project demonstrates how Power BI can be used to analyze transportation data effectively. The dashboard provides valuable insights into booking patterns, customer preferences, and operational performance, helping users make data-driven decisions while strengthening my skills in business intelligence and data visualization.
