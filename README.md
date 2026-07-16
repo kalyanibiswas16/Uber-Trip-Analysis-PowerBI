@@ -51,17 +51,3 @@ Through this project, I gained hands-on experience in Power BI by importing and 
 
 This project demonstrates how Power BI can be used to analyze transportation data effectively. The dashboard provides valuable insights into booking patterns, customer preferences, and operational performance, helping users make data-driven decisions while strengthening my skills in business intelligence and data visualization.
 
-
-##  Dashboard Preview
-
-### Overview Analysis
-
-![Overview Dashboard](overview_screenshot.png)
-
-### Time Analysis
-
-![Time Analysis Dashboard](time analysis_screenshot.png)
-
-### Details Dashboard
-
-![Details Dashboard](details_screenshot.png)
