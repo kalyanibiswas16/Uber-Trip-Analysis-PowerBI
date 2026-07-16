@@ -1,14 +1,14 @@
-## 🚖 Uber Trip Analysis using Power BI
+##  Uber Trip Analysis using Power BI
 
-## 📌 Project Overview
+##  Project Overview
 
 The Uber Trip Analysis Dashboard is an interactive Power BI project designed to analyze ride booking data and transform raw data into meaningful business insights. The dashboard provides a comprehensive view of booking trends, revenue, trip distance, vehicle performance, payment methods, and customer travel patterns through interactive visualizations.
 
-## 🎯 Problem Statement
+##  Problem Statement
 
 Ride-sharing companies generate large amounts of trip data every day, making it difficult to identify useful insights from raw data alone. This project analyzes Uber trip data using Power BI to understand booking trends, payment methods, vehicle preferences, trip distance, and customer behavior through interactive dashboards.
 
-## 🎯 Objectives
+##  Objectives
 
 - Analyze Uber trip booking data.
 - Track booking value and trip distance.
@@ -17,21 +17,21 @@ Ride-sharing companies generate large amounts of trip data every day, making it 
 - Study booking trends by date and time.
 - Create an interactive Power BI dashboard.
 
-## 🛠️ Tools & Technologies Used
+##  Tools & Technologies Used
 
 - Microsoft Power BI
 - Microsoft Excel
 - Power Query
 - DAX (Data Analysis Expressions)
 
-## 📂 Dataset Information
+##  Dataset Information
 
 The project uses two datasets:
 
 - Uber Trip Details
 - Location Table
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 - Overview Analysis Dashboard
 - Time Analysis Dashboard
@@ -42,7 +42,7 @@ The project uses two datasets:
 - Vehicle Analysis
 - Pickup & Drop-off Analysis
 
-## 📚 What I Learned
+##  What I Learned
 
 Through this project, I gained hands-on experience in Power BI by importing and cleaning data, creating relationships between tables, writing DAX measures, designing interactive dashboards, and transforming raw data into meaningful business insights.
 
